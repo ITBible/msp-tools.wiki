@@ -1,6 +1,7 @@
 ## Install the dependencies
 - Web server ([Caddy](https://caddyserver.com/) works wonders)
 - PHP 8.2 or higher with the following PHP Extensions: Ctype, cURL, DOM, Fileinfo, Filter, Hash, Mbstring, OpenSSL, PCRE, PDO, Session, Tokenizer, XML
+- [Composer](https://getcomposer.org/)
 - MySQL 5.7 or higher
 
 ## Clone the repository
