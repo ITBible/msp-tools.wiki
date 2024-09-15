@@ -47,6 +47,8 @@ DB_PASSWORD=password
 Once the repository has been cloned navigate to the project folder and then run the following commands.
 
 ```
+cp .env.example .env
+php artisan key:generate
 composer install
 php artisan migrate
 npm run build
