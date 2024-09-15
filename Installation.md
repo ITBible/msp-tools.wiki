@@ -10,7 +10,8 @@ Clone the repository.
 git clone https://github.com/ITBible/msp-tools.git msp-tools
 ```
 
-## Point your web server to path / public
+## Point your web server
+You can use [this example](https://github.com/ITBible/msp-tools/wiki/Nginx-Config) to get a jump start on configuration.
 
 ## Edit your .env
 You will for sure need to add database information.
